@@ -29,6 +29,28 @@ Here you expose your sensor for a significant period of time. Effects and for wh
 
 Shutter speeds are typically measured in fractions of a second. Most DSLRs and mirrorless cameras can handle shutter speeds of up to **1/4000th** of a second. On the other hand, the longest available shutter speed is typically **30 seconds**. You can use longer shutter speed by using external remote triggers.
 
- 
+### Shutter Speed and Exposure
 
+Another important effect of shutter speed is on exposure, which relates to the brightness of an image.
+
+* By using a **long shutter speed**, your camera sensor gathers a lot of light, and the resulting **photo will be quite bright**.
+* By using a **quick shutter speed**, your camera sensor is only exposed to a small fraction of light, resulting in a **darker photo**.
+
+However, shutter speed is not the only variable which affects the brightness of an image. There are also:
+
+* Aperture
+* ISO
+
+This means you have some flexibility when deciding on a shutter speed, but you need to pick your other settings carefully.
+
+Shutter speed can be a vital tool to capture a photo of the proper brightness:
+
+* On a sunny day, you may need to use a fast shutter speed, so that your photo isn't overexposed.
+* If it is dark, a long shutter speed may be necessary. But for this case you could require a tripod, due to motion blur from hand holding the camera.
+
+### Fast, Slow and Long Shutter Speeds
+
+A fast shutter speed is typically whatever it takes to freeze action. If you are photographing birds, that may be 1/1000th second.
+
+However, in general, for slower moving objects you can take pictures at 1/200th second or 1/100th second, or even longer without introducing motion blur.
 
