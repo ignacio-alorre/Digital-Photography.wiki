@@ -2,8 +2,8 @@
 
 Shutter speed is responsible for two particular things:
 
-    * Changing the **brightness** of your photo
-    * Creating dramatic effects by **freezing action** or **blurring motion**
+* Changing the **brightness** of your photo
+* Creating dramatic effects by **freezing action** or **blurring motion**
 
 ### What is a Camera Shutter?
 
@@ -19,11 +19,11 @@ Shutter speed is the **length of time your camera shutter is open**, exposing li
 
 Here you expose your sensor for a significant period of time. Effects and for what to use it:
 
-    * **Motion Blur**: If Shutter speed is long, moving subjects in your photo will appear blurred along the direction of motion.
-    * **Objects at night and Landscapes**: Long shutter speeds can be used to create a sense of motion on rivers and waterfalls while keeping everything else completely sharp.
+* **Motion Blur**: If Shutter speed is long, moving subjects in your photo will appear blurred along the direction of motion.
+* **Objects at night and Landscapes**: Long shutter speeds can be used to create a sense of motion on rivers and waterfalls while keeping everything else completely sharp.
 
 **FAST SHUTTER SPEED**
-    * **Freeze motion**: If you use an especially fast shutter speed, you can eliminate motion even from fast-moving objects like birds in flight, cars. If you use a fast shutter speed while taking pictures of a water stream, each droplet will hang in the air.
+* **Freeze motion**: If you use an especially fast shutter speed, you can eliminate motion even from fast-moving objects like birds in flight, cars. If you use a fast shutter speed while taking pictures of a water stream, each droplet will hang in the air.
 
 ### How Shutter Speed is Measured?
 
