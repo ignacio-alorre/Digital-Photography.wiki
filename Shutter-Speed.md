@@ -54,3 +54,13 @@ A fast shutter speed is typically whatever it takes to freeze action. If you are
 
 However, in general, for slower moving objects you can take pictures at 1/200th second or 1/100th second, or even longer without introducing motion blur.
 
+### How to Set Shutter Speed
+
+When the camera is set to "Auto" mode, the shutter speed is selected by the camera without your input (and so are aperture and ISO). However, you can still set shutter speed manually:
+
+* **Shutter Priority** mode, you choose the shutter speed and the camera selects the aperture
+* **Manual** mode, you choose both shutter speed and aperture manually
+
+With both of these modes, you can choose to set ISO manually or automatically
+
+**Note**: Experts tend to shoot in **"Aperture Priority" mode 95% of the time**, letting the camera calculate the shutter speed automatically.
