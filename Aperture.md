@@ -47,6 +47,15 @@ As far as depth of field, recall that a large aperture like f/2.8 will result in
 
 If you want to select your aperture manually for a photo, there are two modes which work: **aperture-priority (A)** mode and **manual (M)** mode.
 
+### Lens Limitations: Which Apertures are available?
+
+Every lens has a limit on how large or how small the aperture can get. For almost everyone, the maximum aperture will be more important, because it tells you how much light the lens can capture at its maximum (basically, how dark of an environment you can take photos)
+
+Lens with apertures of f/1.4 or f/1.8 as the maximum aperture is considered to be a "fast" lens, because it can pass through more light than lens with "slow" maximum aperture of f/4.0.
+
+With some zoom lenses, the maximum aperture will change as you zoom in and out. For example, with Nikon 18-55mm f/3.5-5.6 lens, the largest aperture shifts gradually from f/3.5 at the wide end to just f/5.6 at the longer focal lengths.
+
+Prime lenses also tend to have larger maximum apertures than zoom lenses, which is one of their major benefits.
 
 
 
