@@ -41,7 +41,7 @@ As far as depth of field, recall that a large aperture like f/2.8 will result in
 
 **Note**: Don't fret if your photo is too bright or dark at your chosen aperture setting. Most of the time, you'll be able to adjust your shutter speed to compensate or raise your ISO if you have hit your sharp shutter speed limit.
 
-<img src="/ignacio-alorre/Digital-Photography/tree/master/_Images/Intro/app.png" alt="App1" width="450"/>
+<img src="/ignacio-alorre/Digital-Photography/tree/master/_Images/Intro/ape1.png" alt="Aperture1" width="450"/>
 
 ### Setting Your Aperture
 
