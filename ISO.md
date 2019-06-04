@@ -35,10 +35,10 @@ Similarly, if you are using a fast shutter speed to capture action, it's essenti
 
 To maximize your image quality, here are the four steps you need to follow:
 
-1- Select the aperture setting that will provide your desired depth of field
-2- Set your ISO to its base value, and put your shutter speed to whatever setting provides a proper exposure
-3- If your subject is blurry, progressively raise your ISO and use a faster shutter speed until motion blur disappears.
-4- If your ISO is getting too high and you still have the ability to use a wider aperture, open it up until the ISO gets to a more manageable level, even if it means sacrificing some of your desired depth of field.
+1. Select the aperture setting that will provide your desired depth of field
+2. Set your ISO to its base value, and put your shutter speed to whatever setting provides a proper exposure
+3. If your subject is blurry, progressively raise your ISO and use a faster shutter speed until motion blur disappears.
+4. If your ISO is getting too high and you still have the ability to use a wider aperture, open it up until the ISO gets to a more manageable level, even if it means sacrificing some of your desired depth of field.
 
 With these steps, you will find the ideal balance between noise, motion blur and depth of field.
 
