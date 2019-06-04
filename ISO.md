@@ -44,13 +44,13 @@ With these steps, you will find the ideal balance between noise, motion blur and
 
 ### Common ISO Myths and Misconceptions
 
-* **Is ISO "Sensor Sensitivity"?**
+* **Is ISO "Sensor Sensitivity"?**<br>
 Although it may help you to think of ISO as "acting like" camera sensor sensitivity, that's not what it actually does. Instead, digital sensors only have a single sensitivity, regardless of your ISO. It is more accurate to say that ISO is like a mapping to tell your camera how bright the output photo should be, given a particular input exposure.
 
-* **Is ISO Part of Exposure?**
+* **Is ISO Part of Exposure?**<br>
 No, ISO is not part of exposure. Shutter Speed and Aperture brighten your photo by physically capturing more light. ISO doesn't do that, instead, it essentially brightens the photo you already captured. So, photographers don't consider it to be a component of exposure.
 
-* **Is Raising ISO just like Brightening Your Photo on a Computer?**
+* **Is Raising ISO just like Brightening Your Photo on a Computer?**<br>
 Brightening a photo on your computer can act in many ways like raising your ISO, since ti does make noise more visible. But the simple difference is that raising your ISO in the camera nearly always provide better image quality than brightening a photo on your computer.
 
 So it is better to use ISO 800 when required, rather than brightening and ISO 100 photo to a huge degree in post-processing.
