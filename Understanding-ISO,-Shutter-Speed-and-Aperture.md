@@ -24,5 +24,13 @@ With all this in mind. When the aperture is very small, most of the light is blo
 
 In the case the lens aperture is very big, a lot more light would hit the sensor, so we would need a much shorter shutter speed for the image to get properly exposed. If the shutter speed is too low, the sensor would get a lot more light than it needs and the light would start overexposing the image. The overexposed area of the image will look very bright or pure white. In contrast, if the shutter speed is way too high, then the sensor is not able to gather enough light and the image would appear too dark (underexposed).
 
+### What ISO should I set my camera to?
+
+If your camera is equipped with an "Auto ISO" feature you should enable it, so that the camera automatically guesses what the right ISO should be in different lighting conditions. Set your "Minimum ISO" to 200, then set your "Maximum ISO" to 800.
+
+Besides, set the "Minimum Shutter Speed" to 1/100th of a second if you have a short lens below 100mm and to a higher number if you have long lens. Basically, the camera will watch your shutter speed and if it drops below the "Minimum Shutter Speed", it will automatically increase the ISO to a higher number, trying to keep the Shutter Speed above this setting.
+
+The general rule is to set your shutter speed to the largest focal length of your lens. For example, if you have a Nikon 70-300mm f/4.5-5.6 zoom lens, set your minimum shutter speed to 1/300th of a second. The reason is because as the focal length of the lens increases, so do the chances of having a camera shake that will render your images blurry.
+
 
 
