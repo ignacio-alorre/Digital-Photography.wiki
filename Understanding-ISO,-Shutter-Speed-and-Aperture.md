@@ -32,5 +32,23 @@ Besides, set the "Minimum Shutter Speed" to 1/100th of a second if you have a sh
 
 The general rule is to set your shutter speed to the largest focal length of your lens. For example, if you have a Nikon 70-300mm f/4.5-5.6 zoom lens, set your minimum shutter speed to 1/300th of a second. The reason is because as the focal length of the lens increases, so do the chances of having a camera shake that will render your images blurry.
 
+### Exposure Compensation
 
+Modern DSLRs has got the ability of controlling the exposure by using the "exposure compensation". Except for manual mode, exposure compensation works great for all camera modes. Whether you are shooting in A, S, Auto/P modes dialing the exposure compensation up or down will allow you to regulate the exposure and override the camera-guessed settings.
+
+If you find your image (or parts of your image) underexposed or overexposed, you can use exposure compensation to adjust the exposure without manually changing the aperture or shutter speed.
+
+### Should I use Flash or Increase ISO
+
+In case your subject is close enough it is possible to use the flash. But for landscape or architectural photography you should turn off the flash, since it will not be able to brighten up the entire scene. So in low-light situation, the only two options are to either increase the ISO so you can shoot hand-held, or set the camera to the lowest ISO and use a tripod.
+
+### What are "Full Stops"?
+
+Each of the increments between ISO numbers are called a "Full Stop". For example there is one full stop between ISO 100 and ISO 200. While there are two full stops between ISO 100 and ISO 400.
+
+The term "Full Stop" does not just apply to ISOs, the same concept is there for shutter speed and aperture: 1, 1/2, 1/4, 1/8... or f/1, f/1.4, f/2, f/2.8...
+
+### Specific Examples and Case Scenarios
+
+...
 
